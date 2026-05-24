@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+}
+
+
+.navbar {
+    height: 70px;
+    background-color: #071B5A;
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: space-evenly; */
+}
+.logo {
+    height: 80px;
+    display: flex;
+    align-items: start;
+    margin-left: 60%;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 300,
+  'GRAD' 0,
+  'opsz' 24
+}
+.material-icons {
+  color: #ffffff; /* Red */
+}
+.button
+{
+    align-items: flex-end;
+}
+.brg1 {
+    background-image: url(assets/brg1.jpg);
+    background-size: cover;
+    height: 550px;
+    min-height: 20%;
+
+}
+.text {
+    color: #ffffff;
+    font-size: 50px;
+    text-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    padding-left: 40px;
+    padding-top: 40px;
+}
+
+.text span {
+    color: #4A1FCF;
+    display: block;
+    padding-left: 60px;
+}
+
+.ptext {
+    color: white;
+    font-size: 25px;
+    padding-left: 60px;
+    justify-content: center;
+    align-items: center;
+}
+
+.getstarted {
+    background: linear-gradient(
+  135deg,
+  #5B2BE0,
+  #4A1FCF
+);
+
+font-size: 35px;
+padding: 12px 25px;
+margin-top: 20px;
+margin-left: 50px;
+border-radius: 20px;
+}
+.getstarted a {
+    color: white;
+    text-decoration: none;
+}
+
+.text2 {
+    color: rgb(29, 29, 29);
+    font-size: 25px;
+    align-items: center;
+    justify-content: center;
+    font-family: Franklin Gothic small;
+    line-height: 1.7;
+    text-align: center;
+    padding: 40px;
+}
+
+.brg2 {
+    background-image: url(assets/brg2.jpg);
+    height: 650px;
+    background-size: cover;
+    
+}
+.text3 {
+    color: white;
+    font-size: 70px;
+    display: block;
+    text-shadow: black 0em 0em 0.1em;
+    text-align: center;
+    padding: 220px 50px 20px 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+}
+
+.text3 span {
+    color: #602ef5;
+}
+.text4 {
+    color: white;
+    font-size: 30px;
+    font-family: Franklin Gothic small;
+    text-align: center;
+     padding: 10px;
+     align-items: center;
+        justify-content: center;
+}
+.brg1, .brg2 {
+    background-attachment: fixed;
+}
+.text5 {
+    background-color: rgb(29, 29, 29);
+    color: white;
+    height: 300px;
+    line-height: 2em;
+    padding: 40px 60px 30px 30px;
+}
+
+
+/* Login Page */
+
+.login {
+    background-image: url(assets/brg1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    place-items: center;
+    height: 100vh;
+    display: grid;
+}
+.container{
+    background-color:white;
+    max-width: 400px;
+    width: 100%;
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin-left: 40px;
+    margin-right: 40px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.15);
+}
+.container form .head {
+   font-size: 30px;
+   font-weight: 600;
+   margin: 20px 0 10px 0;
+}
+.container form .input-box {
+    width: 100%;
+    height: 45px;
+    margin-top: 25px;
+}
+.container form .input-box input{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    font-size: 16px;
+    border: none;
+}
+.container form .input-box input[type="submit"]{
+    font-size: 17px;
+    color: white;
+    background: linear-gradient(
+  135deg,
+  #5B2BE0,
+  #4A1FCF
+);
+    border-radius: 10px;
+}
+.container form .input-box input[type="submit"]:hover{
+    letter-spacing: 1px;
+    background: linear-gradient(
+  135deg,
+  #5B2BE0,
+  #3c10c3
+);;
+}
+.container .option {
+    font-size: 14px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.container form .button {
+    margin: 40px 0 20px 0;
+}
+.container .Twitter a, .container .Facebook a , .container .instagram a{
+    display: block;
+    width: 100%;
+    height: 45px;
+    font-size: 15px;
+    text-decoration: none;
+    padding-left: 20px;
+    color: #5B2BE0;
+    text-align: left;
+}
+
+.conatiner .Twitter a{
+    background: linear-gradient(
+  135deg,
+  #5B2BE0,
+  #4A1FCF
+);
+}
+.conatiner .Facebook a{
+    background: linear-gradient(
+  135deg,
+  #5B2BE0,
+  #4A1FCF
+);
+}
